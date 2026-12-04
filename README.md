@@ -28,7 +28,7 @@ Daniel Fried 和 Graham Neubig 主讲。全套 23 篇中文笔记按课程官网
 | L20 | 11-12 | [轨迹采样、重排序与 Critic](lectures/20-reranking-and-critics.md) | 课件 |
 | L21 | 11-17 | [树搜索与环境规划](lectures/21-tree-search.md) | 课件 |
 | L22 | 11-19 | [如何信任 AI Agent](lectures/22-trusting-agents.md) | 课件 |
-| L23 | 11-24 | [Sasha Rush 嘉宾场及长程代码 Agent 延伸](lectures/23-sasha-rush.md) | 主讲人公开文章，讲题待核实 |
+| L23 | 11-24 | [Sasha Rush 嘉宾场及长程代码 Agent 延伸](lectures/23-sasha-rush.md) | 主讲人公开文章 |
 
 L16 和 L23 的独立课堂资料尚未核实。L23 的具体讲题也未核实。L19 的官方课件未能读取。这三篇使用公开研究做主题补充，具体依据见各讲开头。
 
