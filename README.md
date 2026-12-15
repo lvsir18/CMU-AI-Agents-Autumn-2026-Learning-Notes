@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">
+    <img src="https://lvsir18.github.io/assets/img/tencent-cloud-promo.svg" width="100%" alt="腾讯云国际站限时特惠：Lighthouse、CVM 云服务器、云数据库低至 $1.68/月起（推广）">
+  </a>
+</p>
+<p align="center"><sub>推广</sub> · <strong><a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">腾讯云国际站热门云产品限时特惠，低至 $1.68/月起 →</a></strong></p>
+
 # CMU 11-768 AI Agents 2026 秋季课程笔记
 
 Daniel Fried 和 Graham Neubig 主讲。全套 23 篇中文笔记按课程官网的教学顺序编排，涵盖工具使用、上下文管理、规划、Agent 训练、系统安全、人机协作与推理时搜索。每讲包含机制、应用例子、复习问答及相应资料。纯教学例子用于解释方法，课堂资料链接列在每篇内。[课程官网](https://www.cmu-agents.com/) · [官方课表](https://www.cmu-agents.com/#/schedule)
