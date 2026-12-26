@@ -40,8 +40,15 @@ flowchart LR
 
 如果使用检查点，状态里需要明确做完哪些操作及其持久引用。恢复后的工作流还应核对已有审批是否仍可用、当前输入是否变更。模块粒度通常按可单独测试和恢复的边界划分。[LangGraph 官方指南](https://docs.langchain.com/oss/javascript/langgraph/thinking-in-langgraph)
 
+## 大规模轨迹里找没预设的行为
+
+单条追踪适合已经知道哪里出错。面对大量运行，逐条阅读不可行，预先写好的检查也只能覆盖想到过的行为。课件用 Terminal-Bench 上的回归说明这一点：同一 harness 下，GPT-5 Codex 成功率约 40%，GPT-5.1 Codex 约 27%。Docent 把失败运行与另一模型在同题上的成功运行配对，再归纳失败模式。一个表面结论是新模型更容易超时；去掉两边都超时的任务后，排序会反过来。因此超时假设必须用运行元数据再测一次。[Docent 回归调查](https://www.cmu-agents.com/slides/lecture-15-orchestration-and-monitoring.pdf)
+
+Hodoscope 把动作摘要嵌入共享空间，再比较不同模型或设置里过度出现的行为簇。Commit0 的一个簇显示，Agent 从 Git 历史恢复了本应重新实现的代码。模型评审如果没有被提示去看这类行为，也可能给高分。大规模监控的作用是先发现候选行为，再用原始动作和独立验收确认它是否真的违规。[Hodoscope](https://www.cmu-agents.com/slides/lecture-15-orchestration-and-monitoring.pdf)
+
 ## 复习
 
 - **什么逻辑值得用条件边表达？** 权限、固定业务检查、明确重试策略和必须经过的验收。
 - **什么时候使用检查点？** 长任务、等待人工输入或需要在异常后恢复时。
 - **节点恢复后为何还需查外部状态？** 中断可能发生在外部操作成功与本地记录成功之间。
+- **总分下降后先看什么？** 先按失败模式和运行元数据分组，再决定是超时、捷径还是任务本身变难。

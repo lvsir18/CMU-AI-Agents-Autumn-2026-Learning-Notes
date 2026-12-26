@@ -20,9 +20,7 @@ Zora Wang 从任务、环境和评价三方面讨论 Agent 基准对真实工作
 
 ## 19 · 人与 Agent 交互
 
-Valerie Chen 的课表主题是人机交互。公开研究可以用来思考澄清、纠错、接管和交接。例如用户要求“整理费用报告”，Agent 可在币种或提交权限不明确时提出简短问题，让用户纠正假设。操作完成后提供摘要与可查看的结果，用户便能决定是否采纳或继续修订。[课程课表](https://www.cmu-agents.com/#/schedule) · [Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/)
-
-评价协作时，同时看输出质量、主动沟通的时机、用户投入、对后续决策的影响和保留的控制权。任务完成率只覆盖其中一项。[Completion ≠ Collaboration](https://arxiv.org/abs/2510.25744)
+Valerie Chen 用同一道数据分析题对照端到端交付和分段协作。对许多任务，过程要给用户可核对的中间结果和领域背景，而不只是最后一份长报告。2019 年的人机交互准则仍然适用：开始前说清能力，进行中允许监视和打断，结束后检查结果并说明后果。PULSE 用少量评分和大量无标签交互比较 Agent 设计。下游影响还包括：Agent 提高产出的同时，可能降低用户对代码的理解，并让后续修改更难。[官方课件](https://www.cmu-agents.com/slides/2026-11-10-valerie-chen.pdf) · [Completion ≠ Collaboration](https://arxiv.org/abs/2510.25744)
 
 ## 20 · 采样与重排序
 
@@ -42,6 +40,6 @@ Karthik Narasimhan 的讲座把可信度与验证设计联系起来。Agent 可�
 
 例如对一项同时约束用户意图和组织规则的任务，可以检查最终状态与用户要求是否一致、操作是否满足策略，并在多次独立运行中记录稳定程度。τ-bench 将用户交互、工具调用和任务规则纳入同类评测问题。[τ-bench](https://arxiv.org/abs/2406.12045)
 
-## 23 · Sasha Rush 嘉宾讲座
+## 23 · 构建代码 Agent 的经验
 
-课表列出 11 月 24 日的嘉宾讲次。当前未核实该讲的公开课件、录像或具体题目。[课程课表](https://www.cmu-agents.com/#/schedule)
+官网课表已确认 11 月 24 日由 Sasha Rush 讲 **Lessons in Building a Coding Agent**。公开课件和录像仍未核实。复习时可把它和仓库级修改、上下文压缩、长 rollout 与推理预算放在一起，但具体案例要以日后公开的课堂材料为准。[课程课表](https://www.cmu-agents.com/#/schedule)

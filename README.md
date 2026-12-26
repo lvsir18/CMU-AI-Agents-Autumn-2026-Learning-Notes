@@ -17,7 +17,7 @@ Daniel Fried 和 Graham Neubig 主讲。全套 23 篇中文笔记按课程官网
 | L02 | 08-27 | [语言模型如何使用工具](lectures/02-tool-use.md) | 课件、录像 |
 | L03 | 09-01 | [长上下文管理](lectures/03-long-context.md) | 课件、录像 |
 | L04 | 09-03 | [记忆与技能](lectures/04-memory-and-skills.md) | 课件、录像 |
-| L05 | 09-08 | [规划、任务分解与多 Agent 协调](lectures/05-planning.md) | 录像，附课件入口 |
+| L05 | 09-08 | [规划、任务分解与多 Agent 协调](lectures/05-planning.md) | 课件、录像 |
 | L06 | 09-10 | [代码与软件工程 Agent](lectures/06-coding-agents.md) | 课件、录像 |
 | L07 | 09-15 | [计算机操作 Agent](lectures/07-computer-use.md) | 课件、录像 |
 | L08 | 09-17 | [Agent 的监督微调](lectures/08-agent-sft.md) | 课件、录像 |
@@ -28,20 +28,20 @@ Daniel Fried 和 Graham Neubig 主讲。全套 23 篇中文笔记按课程官网
 | L13 | 10-06 | [Agent 安全、沙箱与凭据管理](lectures/13-agent-safety.md) | 课件、录像 |
 | L14 | 10-08 | [OpenHands 的架构与实践](lectures/14-openhands.md) | 课件、录像 |
 | L15 | 10-20 | [工作流编排与监控](lectures/15-orchestration.md) | 课件 |
-| L16 | 10-22 | [Agent 可观测性与监控](lectures/16-observability.md) | 同主题延伸阅读 |
+| L16 | 10-22 | [Agent 可观测性与监控](lectures/16-observability.md) | 课表列出阅读材料，课件未公开 |
 | L17 | 10-27 | [Agent 与未来工作](lectures/17-future-of-work.md) | 课件 |
 | L18 | 10-29 | [多 Agent 系统](lectures/18-multi-agent-systems.md) | 课件 |
-| L19 | 11-10 | [人与 Agent 的交互](lectures/19-human-agent-interaction.md) | 主讲人论文与相关研究 |
+| L19 | 11-10 | [人与 Agent 的交互](lectures/19-human-agent-interaction.md) | 课件 |
 | L20 | 11-12 | [轨迹采样、重排序与 Critic](lectures/20-reranking-and-critics.md) | 课件 |
 | L21 | 11-17 | [树搜索与环境规划](lectures/21-tree-search.md) | 课件 |
 | L22 | 11-19 | [如何信任 AI Agent](lectures/22-trusting-agents.md) | 课件 |
-| L23 | 11-24 | [Sasha Rush 嘉宾场及长程代码 Agent 延伸](lectures/23-sasha-rush.md) | 主讲人公开文章 |
+| L23 | 11-24 | [构建代码 Agent 的经验](lectures/23-sasha-rush.md) | 课表已确认讲题，课件未公开 |
 
-L16 和 L23 的独立课堂资料尚未核实。L23 的具体讲题也未核实。L19 的官方课件未能读取。这三篇使用公开研究做主题补充，具体依据见各讲开头。
+L19 已按现已公开的 [Valerie Chen 课件](https://www.cmu-agents.com/slides/2026-11-10-valerie-chen.pdf) 补全。L23 的课表题目已确认为 Lessons in Building a Coding Agent，公开课件和录像仍未放出，笔记里的自摘要材料是延伸阅读。L16 的课表列出 Eric Wallace 与阅读材料，独立课件仍未公开。
 
 ## 官网与录像对照
 
-截至 2026 年 11 月 30 日，官网课表有 23 个教学主题，含嘉宾场。项目答疑、海报展示和假期单列。Graham Neubig 的讲师版可核对 L01–L14 共 14 个讲次，课程列表正文未提供可读取的实时总数。CMU CS Learn 官方频道的列表快照显示 3 个视频，第 1 讲已有两个版本。L01 的时间轴对应校方剪辑版，L02–L14 的回看链接对应讲师版。[官方课表](https://www.cmu-agents.com/#/schedule) · [讲师版播放列表](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM) · [录像索引](https://youtubecollector.com/lectures/carnegie-mellon-university-11-768) · [CS Learn 版播放列表](https://www.youtube.com/playlist?list=PLf0BEPn2BGr0) · [CS Learn 官方频道](https://www.youtube.com/channel/UCqvooOJo8792T83va7LMMSA)
+截至 2026 年 12 月 26 日，官网课表有 23 个教学主题，含嘉宾场。项目答疑、海报展示和假期单列。Graham Neubig 的讲师版可核对 L01–L14 共 14 个讲次，课程列表正文未提供可读取的实时总数。CMU CS Learn 官方频道的列表快照显示 3 个视频，第 1 讲已有两个版本。L01 的时间轴对应校方剪辑版，L02–L14 的回看链接对应讲师版。[官方课表](https://www.cmu-agents.com/#/schedule) · [讲师版播放列表](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM) · [录像索引](https://youtubecollector.com/lectures/carnegie-mellon-university-11-768) · [CS Learn 版播放列表](https://www.youtube.com/playlist?list=PLf0BEPn2BGr0) · [CS Learn 官方频道](https://www.youtube.com/channel/UCqvooOJo8792T83va7LMMSA)
 
 ## 与 CS336 的概念对照
 

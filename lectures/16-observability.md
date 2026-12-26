@@ -3,7 +3,7 @@
 [课程目录](../README.md) · [上一讲 L15](15-orchestration.md) · [下一讲 L17](17-future-of-work.md)
 
 2026 年 10 月 22 日 · Eric Wallace  
-资料状态 · 本讲保留官网主题与日期。未核实该讲独立公开课件或录像。以下为同主题延伸阅读，依据 OpenTelemetry 文档与公开研究。[课程课表](https://www.cmu-agents.com/#/schedule) · [OpenTelemetry 与 Agent 追踪](https://opentelemetry.io/blog/2026/genai-observability/) · [Monitoring Monitorability](https://proceedings.mlr.press/v306/guan26h.html)
+资料状态 · 官网课表列出 Eric Wallace 的 **Safety 2: Observability and Monitoring**，阅读材料为 *Securing our frontier model training environment*。截至本次整理，仍未核实该讲的独立公开课件或录像。以下保留同主题延伸阅读，不把 L15 的编排监控课件重复成本讲实录。[课程课表](https://www.cmu-agents.com/#/schedule) · [OpenTelemetry 与 Agent 追踪](https://opentelemetry.io/blog/2026/genai-observability/) · [Monitoring Monitorability](https://proceedings.mlr.press/v306/guan26h.html)
 
 ## 指标、日志和追踪
 
